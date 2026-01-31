@@ -1,0 +1,23 @@
+@import "../../Assets/scss/all_genreal.scss";
+.usernameForm {
+  box-shadow: 0px 1px 10px $white-dark;
+  padding: 16px 24px;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  .createAccountText {
+    color: $primary;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+.homeContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100% - 65px);
+}

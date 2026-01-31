@@ -1,0 +1,170 @@
+@import "../../Assets/scss/all_genreal.scss";
+
+.container {
+  display: flex;
+  height: calc(100% - 65px);
+
+  .availableUsers {
+    padding: 10px;
+    width: 20%;
+    overflow: hidden;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    .userDiv {
+      cursor: pointer;
+      padding: 10px;
+      background-color: $white;
+      color: $primary;
+      border: 2px solid $primary;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      border-radius: 8px;
+
+      img {
+        height: 25px;
+        width: 25px;
+      }
+
+      span {
+        font-size: 22px;
+        font-weight: 600;
+      }
+
+      &.selectedUser {
+        background-color: $primary;
+        color: $white;
+      }
+    }
+  }
+
+  .chatContainer {
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 10px;
+    position: relative;
+    width: 77%;
+    border-left: 2px solid $primary;
+
+    ul {
+      list-style-type: none;
+      gap: 10px;
+      padding: 0px 10px 0px 10px;
+      display: flex;
+      overflow-y: auto;
+      flex-direction: column;
+
+      &::-webkit-scrollbar {
+        width: 6px; /* Adjust width */
+        height: 12px; /* For horizontal scrollbar */
+      }
+
+      /* Track (background) of the scrollbar */
+      &::-webkit-scrollbar-track {
+        background: $white; /* Track color */
+      }
+
+      /* Handle (thumb) of the scrollbar */
+      &::-webkit-scrollbar-thumb {
+        background: $primary; /* Handle color */
+        border-radius: 6px; /* Rounded corners */
+      }
+
+      /* Handle on hover */
+      &::-webkit-scrollbar-thumb:hover {
+        background: $primary-dark; /* Darker handle on hover */
+      }
+
+      li {
+        .chatItem {
+          display: flex;
+          flex-direction: column;
+
+          padding: 5px 10px;
+          width: fit-content;
+          font-size: 22px;
+          max-width: 70%;
+          height: auto;
+          border-radius: 8px;
+
+          span {
+            word-wrap: break-word;
+          }
+
+          &.senderMsg {
+            position: relative;
+            background-color: $primary;
+            color: $white;
+            margin-left: auto;
+            .chatTime {
+              margin-top: 2px;
+              font-size: 12px;
+              align-self: flex-start;
+            }
+
+            &::after {
+              content: "";
+              position: absolute;
+              border-radius: 50%;
+              bottom: 0;
+              right: -10px;
+              width: 0;
+              height: 0;
+              border-top: 10px solid transparent;
+              border-bottom: 10px solid transparent;
+              border-left: 16px solid $primary;
+            }
+          }
+
+          &.receiverMsg {
+            position: relative;
+            background-color: $white-dark;
+            color: $black;
+            margin-right: auto;
+
+            &::after {
+              content: "";
+              position: absolute;
+              border-radius: 50%;
+              bottom: 0;
+              left: -10px;
+              width: 0;
+              height: 0;
+              border-top: 10px solid transparent;
+              border-bottom: 10px solid transparent;
+
+              border-right: 16px solid $white-dark;
+            }
+
+            .chatTime {
+              font-size: 12px;
+              align-self: flex-end;
+            }
+          }
+        }
+      }
+    }
+
+    .sendMessageContainer {
+      display: flex;
+      gap: 15px;
+
+      button {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+    }
+  }
+}
+
+.alertBox {
+  align-items: center;
+  margin: auto;
+  span {
+    font-size: 18px;
+    font-weight: 600;
+  }
+}

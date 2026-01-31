@@ -1,0 +1,49 @@
+$primary: #815ad6;
+$primary-dark: #724ebf;
+$white: #ffffff;
+$white-dark: rgb(220, 220, 220);
+$red: rgb(205, 0, 0);
+$red-dark: rgb(165, 2, 2);
+$black: Black;
+.primaryButton {
+  background-color: $primary !important;
+  color: $white !important;
+
+  &:hover {
+    background-color: $primary-dark !important;
+  }
+}
+
+.secondaryButton {
+  background-color: $white !important;
+  color: $primary !important;
+  border: 1px solid $primary !important;
+
+  &:hover {
+    background-color: $white-dark !important;
+  }
+}
+
+.deleteButton {
+  background-color: $red !important;
+  color: $white !important;
+  border: 1px solid $red !important;
+
+  &:hover {
+    background-color: $red-dark !important;
+  }
+}
+
+.input {
+  > div {
+    > fieldset {
+      border-color: $primary !important;
+      > legend {
+        color: $primary !important;
+        span {
+          color: $primary !important;
+        }
+      }
+    }
+  }
+}

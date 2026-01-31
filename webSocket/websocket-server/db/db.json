@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "d912",
+      "username": "archit",
+      "password": "12345"
+    },
+    {
+      "id": "9d8a",
+      "username": "john",
+      "password": "12345"
+    }
+  ],
+  "chats": [
+    {
+      "id": "3b85",
+      "chatId": "d912_9d8a",
+      "time": "10:49",
+      "date": "01-10-2024",
+      "message": "hello",
+      "receiverId": "d912",
+      "senderId": "9d8a"
+    },
+    {
+      "id": "146a",
+      "chatId": "d912_9d8a",
+      "time": "10:49",
+      "date": "01-10-2024",
+      "message": "hi",
+      "receiverId": "9d8a",
+      "senderId": "d912"
+    },
+    {
+      "id": "6897",
+      "chatId": "d912_9d8a",
+      "time": "11:29",
+      "date": "01-10-2024",
+      "message": "hhelo",
+      "receiverId": "d912",
+      "senderId": "9d8a"
+    },
+    {
+      "id": "836d",
+      "chatId": "d912_9d8a",
+      "time": "11:30",
+      "date": "01-10-2024",
+      "message": "hii man",
+      "receiverId": "d912",
+      "senderId": "9d8a"
+    },
+    {
+      "id": "4168",
+      "chatId": "d912_9d8a",
+      "time": "11:30",
+      "date": "01-10-2024",
+      "message": "hello john",
+      "receiverId": "9d8a",
+      "senderId": "d912"
+    },
+    {
+      "id": "dd41",
+      "chatId": "d912_9d8a",
+      "time": "11:30",
+      "date": "01-10-2024",
+      "message": "hello",
+      "receiverId": "9d8a",
+      "senderId": "d912"
+    }
+  ]
+}

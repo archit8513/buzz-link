@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "d912",
+      "username": "archit",
+      "password": "12345"
+    },
+    {
+      "id": "9d8a",
+      "username": "john",
+      "password": "12345"
+    }
+  ],
+  "chats": [
+    
+  ]
+}
